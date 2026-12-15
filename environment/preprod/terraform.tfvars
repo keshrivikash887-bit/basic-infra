@@ -10,6 +10,11 @@ rgs={
             name="babaTilluji"
             location="Central India"
         }
+
+           rg3={
+            name="babaTillujijaji"
+            location="Central India"
+        }
     }
 
 stg={
