@@ -1,8 +1,8 @@
 variable "rgs" {
-  
+
 }
 
 
 variable "stg" {
-  
+
 }
